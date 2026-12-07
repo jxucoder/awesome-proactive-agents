@@ -2,7 +2,7 @@
 
 > A curated list of proactive agents: systems that decide whether, when, and how far to help without a new explicit request.
 
-Primary sources were checked on 2026-11-15. A resource is listed only when a paper, official repository, or author-hosted page shows that behavior. An agent that waits for a goal and then uses tools is not included merely because it is called proactive.
+Primary sources were checked on 2026-12-07. A resource is listed only when a paper, official repository, or author-hosted page shows that behavior. An agent that waits for a goal and then uses tools is not included merely because it is called proactive.
 
 ## What Counts
 
@@ -60,6 +60,8 @@ A proactive agent takes initiative with a person or a shared situation. It may a
 - **ProactiveEval: A Unified Evaluation Framework for Proactive Dialogue Agents** (Tianjian Liu et al., 2025) - Splits proactive dialogue into target planning and dialogue guidance, with 328 evaluation environments across 6 domains. [[arXiv]](https://arxiv.org/abs/2508.20973) [[GitHub]](https://github.com/liutj9/ProactiveEval)
 - **Omni-Life: Benchmarking Omnimodal Real-Time AI Assistants in People's Daily Lives** (Hong et al., 2026) - Scores whether a real-time audiovisual assistant should help, including 555 required intervention events and 110 videos that should stay silent throughout. [[arXiv]](https://arxiv.org/abs/2611.02835) [[GitHub]](https://github.com/todayai-labs/omni-life) [[Project]](https://todayai-labs.github.io/omni-life/)
 - **AutoBuddy: Evaluating Proactive, Always-On Agents on Task Discovery and Execution in a Simulated Workplace** (Shiqi Chen et al., 2026) - Tests whether an always-on agent can find pending workplace obligations in mail, chat, and records and carry them out without being asked. [[arXiv]](https://arxiv.org/abs/2611.12393)
+- **EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants** (Chaeyoung Jung et al., 2026) - Scores whether an egocentric assistant speaks up about an off-screen sound and stays silent when the wearer likely already knows about the change. [[arXiv]](https://arxiv.org/abs/2612.01461) [[Project]](https://cyongong.github.io/egosos/)
+- **MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness** (Beiduo Chen et al., 2026) - Gives every request four matched versions that cross surface ambiguity with missing information, and scores whether the agent asks before acting. [[arXiv]](https://arxiv.org/abs/2612.05041) [[GitHub]](https://github.com/Mckysse/MuddleBench) [[Dataset]](https://huggingface.co/datasets/McmanusChen/MuddleBench)
 
 ## Intervention Decisions
 
@@ -77,6 +79,15 @@ A proactive agent takes initiative with a person or a shared situation. It may a
 - **The Price of Scale in Proactive Memory Recall** (Yichuan Chen and Xin Wang, 2026) - Treats the choice to surface a stored memory without being asked as an interruption decision whose difficulty grows with the size of the memory store. [[arXiv]](https://arxiv.org/abs/2610.34507) [[GitHub]](https://github.com/RiverChenStillCompiling/price-of-scale)
 - **SurgStream: A Workflow-Anchored Proactive Streaming Framework and Benchmark for Real-Time Surgical Video Understanding** (Ruipeng Ma et al., 2026) - Supervises when a surgical-video assistant should respond inside a clinical window, and SurgStream-Bench's 11.7K streaming interactions include proactive alerts. [[arXiv]](https://arxiv.org/abs/2611.01982)
 - **Deep Personalization: Continuous Context Observation for Local Proactive Agents** (Yijia Shao et al., 2026) - Coco watches desktop activity on device and learns from engagement and dismissal when offering help would be useful rather than disruptive. [[arXiv]](https://arxiv.org/abs/2611.13457) [[GitHub]](https://github.com/collaborative-agents/coco)
+- **EviBridge: Encoding Predictive Visual Evidence for Proactive Interaction** (Zhichao Huang et al., 2026) - Prepares during a tool handover and decides whether streaming evidence supports a response or a cancellation. [[arXiv]](https://arxiv.org/abs/2611.20916)
+- **BLIP-Live: Balancing Timeliness & Firing Precision in Proactive Streaming Video Agents** (Kanchana Ranasinghe et al., 2026) - Treats streaming proactivity as a choice between responding and staying silent, and specifies that choice with human annotations of response content and timing. [[arXiv]](https://arxiv.org/abs/2611.21553) [[Project]](https://bliplive.salesforceresearch.ai)
+- **SimplePro: A Simple Baseline for Proactive Video Understanding** (Yilin Wang et al., 2026) - Lets a frozen vision-language model decide, from recent frames, bounded history, and prior answers, whether new evidence warrants a response or silence. [[arXiv]](https://arxiv.org/abs/2611.23954)
+- **SHUSH: Emission-Aware Reward Design for Proactive Video Assistants** (Shawn Liang et al., 2026) - Prices extra replies in the training reward so a proactive video assistant pays for unnecessary or repeated speech. [[arXiv]](https://arxiv.org/abs/2611.26478)
+- **Speak When You See It: Proactive Task Assistants Should Wait for Evidence, Not the Clock** (Bohe Chen, 2026) - Shows that elapsed time alone can score step-completion and mistake alerts on Ego-MC-Bench and QICD, and trains the speak-or-wait decision to depend on the frames at that moment. [[arXiv]](https://arxiv.org/abs/2611.30895)
+- **StreamCoach: Proactive Sports Coaching via Continuous Visual Reasoning** (Xiaoye Liang et al., 2026) - Gates spoken sports coaching on accumulated visual evidence and trains both the timing and the content of that feedback. [[arXiv]](https://arxiv.org/abs/2611.32281)
+- **A Proactive Longitudinal Clinical Agent for ICU Monitoring** (Qian Yang et al., 2026) - ICUGuardian watches a longitudinal ICU record and anticipates an intervention, and physicians reviewed whether the alert times were appropriate. [[arXiv]](https://arxiv.org/abs/2611.37906) [[GitHub]](https://github.com/MAGIC-AI4Med/ICUGuardian)
+- **LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant** (Yuandong Yang et al., 2026) - Tells a frozen vision-language model, while a user's task is still unfolding, when to wait, respond, or send an update. [[arXiv]](https://arxiv.org/abs/2611.40933) [[Project]](https://mcg-nju.github.io/LiveCue)
+- **BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance** (Kanchana Ranasinghe et al., 2026) - Trains a separate controller to decide when a streaming video assistant should speak, without updating the model that writes the reply. [[arXiv]](https://arxiv.org/abs/2612.07612) [[Project]](https://bliplive.salesforceresearch.ai)
 
 ## Anticipation, Memory, and Context
 
@@ -91,6 +102,7 @@ A proactive agent takes initiative with a person or a shared situation. It may a
 - **ContextAgent: Context-Aware Proactive LLM Agents with Open-World Sensory Perceptions** (Bufang Yang et al., NeurIPS 2025) - Predicts whether wearable video, audio, and past personas justify proactive service outside a closed desktop UI. [[arXiv]](https://arxiv.org/abs/2505.14668) [[GitHub]](https://github.com/openaiotlab/ContextAgent)
 - **AssistantX: An LLM-Powered Proactive Assistant in Collaborative Human-Populated Environment** (Sun et al., IROS 2025) - Service-robot assistant for proactive collaboration in human-populated spaces, evaluated on a dataset of 210 real-world tasks. [[arXiv]](https://arxiv.org/abs/2409.17655) [[Project]](https://assistantx-agent.github.io/AssistantX/)
 - **MemoProAgent: Toward Memory-Driven Proactive Assistance** (Shenglai Zeng et al., 2026) - Decides whether a long personal memory justifies an interruption, and MemoProBench scores that content and timing against human-verified trigger windows. [[arXiv]](https://arxiv.org/abs/2610.22671) [[GitHub]](https://github.com/facebookresearch/Memo-Pro-Agent) [[Dataset]](https://huggingface.co/datasets/facebook/MemProBench)
+- **Scaling Proactive Compute: When Agents Anticipate the Task** (Shayan Talaei et al., 2026) - Studies context that is already available, such as a repository or a legal filesystem, during idle time before the task arrives. [[arXiv]](https://arxiv.org/abs/2612.00191) [[GitHub]](https://github.com/ScalingIntelligence/proactive-compute) [[Project]](https://proactive-compute.stanford.edu)
 
 ## Dialogue and Collaboration
 
@@ -98,6 +110,8 @@ A proactive agent takes initiative with a person or a shared situation. It may a
 - **ProACT: Towards Breakdown-Aware Proactive Agent in Multi-User Collaboration** (Shu Yang et al., 2026) - Watches a collaboration for breakdowns such as forgotten constraints, ambiguous goals, and stalled discussion, then decides whether to intervene. [[arXiv]](https://arxiv.org/abs/2607.03730)
 - **PRINCIPLES: Synthetic Strategy Memory for Proactive Dialogue Agents** (Kim et al., EMNLP 2025 Findings) - Builds a reusable strategy memory with offline self-play so a dialogue agent can plan its next move without extra training. [[arXiv]](https://arxiv.org/abs/2509.17459) [[Project]](https://huggingface.co/spaces/kimnamssya/Principles)
 - **Proactive Conversational Agents with Inner Thoughts** (Xingyu Liu et al., 2024) - A multi-party agent keeps a covert train of thought and seeks a moment when that thought is worth saying. [[arXiv]](https://arxiv.org/abs/2501.00383)
+- **CoPlay: Learning When to Speak and What to Say as Game Companions** (Chenkai Pan et al., 2026) - Watches a player's screen and treats silence as the usual response, and CoPlayBench labels the windows where an unprompted line is warranted. [[arXiv]](https://arxiv.org/abs/2611.37162) [[GitHub]](https://github.com/openraiser/CoPlayer) [[Project]](https://openraiser.github.io/CoPlayer/) [[Dataset]](https://huggingface.co/datasets/OpenRaiser/CoPlayBench)
+- **Proact-VL2: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction** (Jingyu Tang et al., 2026) - Trains a companion that shares a live video to choose when and how to make an open-ended contribution. [[arXiv]](https://arxiv.org/abs/2612.01017)
 
 ## Studies of Proactive Support
 
@@ -106,6 +120,7 @@ A proactive agent takes initiative with a person or a shared situation. It may a
 - **ProMemAssist: Exploring Timely Proactive Assistance Through Working Memory Modeling in Multi-Modal Wearable Devices** (Pu et al., UIST 2025) - Smart glasses estimate working memory and use it to time assistance; a 12-person study compares it with an LLM baseline. [[arXiv]](https://arxiv.org/abs/2507.21378)
 - **The Agency Gap in AI-Supported Writing: How Reactive and Proactive Agent Designs Shape Multimodal Reasoning** (Jin et al., 2025) - Compares a writing agent that waits to be prompted with one that sequences questions and feedback during multimodal analytical writing. [[arXiv]](https://arxiv.org/abs/2507.04398)
 - **Assistance or Disruption? Exploring and Evaluating the Design and Trade-offs of Proactive AI Programming Support** (Pu et al., CHI 2025) - Studies Codellaborator, which offers programming help from editor activity, against a prompt-only baseline. [[arXiv]](https://arxiv.org/abs/2502.18658)
+- **Controlling Proactive Multimodal AI: Separating Perception from Participation** (Muawiz Feroze Khan et al., 2026) - SpotMe senses screen, speech, and interaction and chooses silence, asking, or assistance, and a 16-person study separates what people allow it to perceive from how far it may participate. [[arXiv]](https://arxiv.org/abs/2611.22431)
 
 ## Safety and Deployed Systems
 

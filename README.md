@@ -2,7 +2,7 @@
 
 > A curated list of proactive agents: systems that decide whether, when, and how far to help without a new explicit request.
 
-Primary sources were checked on 2026-12-07. A resource is listed only when a paper, official repository, or author-hosted page shows that behavior. An agent that waits for a goal and then uses tools is not included merely because it is called proactive.
+Primary sources were checked on 2026-12-28. A resource is listed only when a paper, official repository, or author-hosted page shows that behavior. An agent that waits for a goal and then uses tools is not included merely because it is called proactive.
 
 ## What Counts
 
@@ -36,7 +36,7 @@ A proactive agent takes initiative with a person or a shared situation. It may a
 
 ## Surveys and Foundations
 
-- **Foundations of Proactive Agents: Principles, Technical Layers, and Proactivity-Gym** (Jio Oh et al., 2026) - Design principles for proactive LLM agents that use idle compute before a user asks: task capability, temporal allocation, and trust, plus the Proactivity-Gym project. [[arXiv]](https://arxiv.org/abs/2609.37267) [[Project]](https://harryoh99.github.io/foundations_of_proactive_agents/)
+- **Foundations of Proactive Agents: Principles, Technical Layers, and Proactivity-Gym** (Jio Oh et al., 2026) - Design principles for proactive LLM agents that use idle compute before a user asks: task capability, temporal allocation, and trust, plus the Proactivity-Gym project. [[arXiv]](https://arxiv.org/abs/2609.37267) [[Project]](https://www.jiooh.com/FoPA/)
 - **Proactive Service Agents: A Unified Decision Framework, Methods, and Evaluation** (Yan Tang et al., 2026) - Survey that treats proactive service as inferring an opportunity from incomplete signals and choosing among staying silent, asking, assisting, and acting. [[arXiv]](https://arxiv.org/abs/2609.03727)
 - **Agentic Coding Needs Proactivity, Not Just Autonomy** (Bui, 2026) - Position paper separating proactivity from autonomy for coding agents: noticing a relevant change before the developer asks, and deciding whether to surface it. [[arXiv]](https://arxiv.org/abs/2605.06717)
 - **Knowing Isn't Understanding: Re-grounding Generative Proactivity with Epistemic and Behavioral Insight** (Kaur et al., ICML 2026) - Argues that proactivity matters when users cannot yet say what is missing, and that unrequested interventions can also misdirect or overwhelm them. [[arXiv]](https://arxiv.org/abs/2602.15259)
@@ -44,6 +44,7 @@ A proactive agent takes initiative with a person or a shared situation. It may a
 - **A Survey on Proactive Dialogue Systems: Problems, Methods, and Prospects** (Deng et al., IJCAI 2023) - Survey of conversational agents that steer a dialogue toward a system-side target or goal. [[arXiv]](https://arxiv.org/abs/2305.02750) [[Reading list]](https://github.com/dengyang17/ProactiveDialogues)
 - **Planning for Proactive Assistance in Environments with Partial Observability** (Kulkarni et al., 2021) - Plans assistance in a shared environment so the action lowers the human's task cost and the human can tell that it does. [[arXiv]](https://arxiv.org/abs/2105.00525)
 - **Principles of Mixed-Initiative User Interfaces** (Horvitz, 1999) - Principles for an interface agent that senses activity and chooses among acting, asking, and deferring, using the cost of interrupting the user; demonstrated with the LookOut scheduling assistant. [[PDF]](https://erichorvitz.com/chi99horvitz.pdf)
+- **Uncertainty Aware Decision Making and Safety Guarantees in Proactive Systems with Physical Actuation** (Gawade et al., 2026) - Survey of systems that anticipate human needs and initiate assistance without an explicit request, covering whether, when, and how to intervene under uncertainty when the action is physical. [[arXiv]](https://arxiv.org/abs/2612.15787)
 
 ## Benchmarks and Evaluation
 
@@ -62,6 +63,10 @@ A proactive agent takes initiative with a person or a shared situation. It may a
 - **AutoBuddy: Evaluating Proactive, Always-On Agents on Task Discovery and Execution in a Simulated Workplace** (Shiqi Chen et al., 2026) - Tests whether an always-on agent can find pending workplace obligations in mail, chat, and records and carry them out without being asked. [[arXiv]](https://arxiv.org/abs/2611.12393)
 - **EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants** (Chaeyoung Jung et al., 2026) - Scores whether an egocentric assistant speaks up about an off-screen sound and stays silent when the wearer likely already knows about the change. [[arXiv]](https://arxiv.org/abs/2612.01461) [[Project]](https://cyongong.github.io/egosos/)
 - **MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness** (Beiduo Chen et al., 2026) - Gives every request four matched versions that cross surface ambiguity with missing information, and scores whether the agent asks before acting. [[arXiv]](https://arxiv.org/abs/2612.05041) [[GitHub]](https://github.com/Mckysse/MuddleBench) [[Dataset]](https://huggingface.co/datasets/McmanusChen/MuddleBench)
+- **SVI-Bench: Evaluating Human-Perceived Interaction Trajectories in Streaming Video Systems** (Jianan Lin et al., 2026) - Scores a streaming assistant on proactive triggering and on staying silent, not only on the content of isolated replies. [[arXiv]](https://arxiv.org/abs/2612.20777)
+- **LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation** (Ruichao Mao et al., 2026) - Includes asynchronous episodes in which a bill anomaly, itinerary change, or safety alert arrives and the agent must push now, defer, or filter. [[arXiv]](https://arxiv.org/abs/2612.26010)
+- **ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?** (Jie Yin et al., 2026) - Without an explicit request, a mobile agent may search, wait, or commit a proposal, and a proposal is scored only inside a human-adjudicated intervention window. [[arXiv]](https://arxiv.org/abs/2612.26541)
+- **AAC-Bench: Benchmarking Audio as Context for Proactive Voice Agents** (The Hieu Pham et al., AAMAS 2027 Findings) - The user's request never mentions the surrounding sound, and the agent must decide whether to notify, interrupt, stay silent, or leave its reply unchanged. [[arXiv]](https://arxiv.org/abs/2612.40235) [[GitHub]](https://github.com/hieugiaosu/AAC-Bench) [[Project]](https://hieugiaosu.github.io/AAC-Bench/) [[Dataset]](https://huggingface.co/datasets/ML4USpeech/AAC-Bench)
 
 ## Intervention Decisions
 
@@ -88,6 +93,10 @@ A proactive agent takes initiative with a person or a shared situation. It may a
 - **A Proactive Longitudinal Clinical Agent for ICU Monitoring** (Qian Yang et al., 2026) - ICUGuardian watches a longitudinal ICU record and anticipates an intervention, and physicians reviewed whether the alert times were appropriate. [[arXiv]](https://arxiv.org/abs/2611.37906) [[GitHub]](https://github.com/MAGIC-AI4Med/ICUGuardian)
 - **LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant** (Yuandong Yang et al., 2026) - Tells a frozen vision-language model, while a user's task is still unfolding, when to wait, respond, or send an update. [[arXiv]](https://arxiv.org/abs/2611.40933) [[Project]](https://mcg-nju.github.io/LiveCue)
 - **BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance** (Kanchana Ranasinghe et al., 2026) - Trains a separate controller to decide when a streaming video assistant should speak, without updating the model that writes the reply. [[arXiv]](https://arxiv.org/abs/2612.07612) [[Project]](https://bliplive.salesforceresearch.ai)
+- **Interruption Is Negative Help: A Saved-Effort Currency for Proactive Personalized Assistance** (Yixin Su et al., KDD 2027) - SAVE decides how many unasked steps to execute by counting help as saved effort and interruption as negative saved effort, with silence scoring zero. [[arXiv]](https://arxiv.org/abs/2612.12824)
+- **Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention** (Tingyu Cao et al., AAAI 2027) - SIMPL decides when to intervene from desktop activity before the user asks, and treats a mistimed intervention as itself disruptive. [[arXiv]](https://arxiv.org/abs/2612.21785) [[GitHub]](https://github.com/vizn-ava/SIMPL)
+- **ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics** (Yuheng Zhao et al., PacificVis 2027) - Decides whether and what to clarify before executing an ambiguous analytics request, balancing the value of the question against the cost of interrupting. [[arXiv]](https://arxiv.org/abs/2612.34785)
+- **Prepare to Commit: Four-State On-Policy Self-Distillation for Proactive Video Response Timing** (Wenxuan Zhao et al., 2026) - A controller can wait, prepare a response, cancel that preparation, or respond, instead of only choosing between speaking and remaining silent. [[arXiv]](https://arxiv.org/abs/2612.36752)
 
 ## Anticipation, Memory, and Context
 
@@ -103,6 +112,7 @@ A proactive agent takes initiative with a person or a shared situation. It may a
 - **AssistantX: An LLM-Powered Proactive Assistant in Collaborative Human-Populated Environment** (Sun et al., IROS 2025) - Service-robot assistant for proactive collaboration in human-populated spaces, evaluated on a dataset of 210 real-world tasks. [[arXiv]](https://arxiv.org/abs/2409.17655) [[Project]](https://assistantx-agent.github.io/AssistantX/)
 - **MemoProAgent: Toward Memory-Driven Proactive Assistance** (Shenglai Zeng et al., 2026) - Decides whether a long personal memory justifies an interruption, and MemoProBench scores that content and timing against human-verified trigger windows. [[arXiv]](https://arxiv.org/abs/2610.22671) [[GitHub]](https://github.com/facebookresearch/Memo-Pro-Agent) [[Dataset]](https://huggingface.co/datasets/facebook/MemProBench)
 - **Scaling Proactive Compute: When Agents Anticipate the Task** (Shayan Talaei et al., 2026) - Studies context that is already available, such as a repository or a legal filesystem, during idle time before the task arrives. [[arXiv]](https://arxiv.org/abs/2612.00191) [[GitHub]](https://github.com/ScalingIntelligence/proactive-compute) [[Project]](https://proactive-compute.stanford.edu)
+- **EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance** (Lisheng Chen et al., 2026) - Selects event windows from observed human behavior so a robot can assess an unexpressed assistance need without a user-issued request. [[arXiv]](https://arxiv.org/abs/2612.26362)
 
 ## Dialogue and Collaboration
 
@@ -121,12 +131,16 @@ A proactive agent takes initiative with a person or a shared situation. It may a
 - **The Agency Gap in AI-Supported Writing: How Reactive and Proactive Agent Designs Shape Multimodal Reasoning** (Jin et al., 2025) - Compares a writing agent that waits to be prompted with one that sequences questions and feedback during multimodal analytical writing. [[arXiv]](https://arxiv.org/abs/2507.04398)
 - **Assistance or Disruption? Exploring and Evaluating the Design and Trade-offs of Proactive AI Programming Support** (Pu et al., CHI 2025) - Studies Codellaborator, which offers programming help from editor activity, against a prompt-only baseline. [[arXiv]](https://arxiv.org/abs/2502.18658)
 - **Controlling Proactive Multimodal AI: Separating Perception from Participation** (Muawiz Feroze Khan et al., 2026) - SpotMe senses screen, speech, and interaction and chooses silence, asking, or assistance, and a 16-person study separates what people allow it to perceive from how far it may participate. [[arXiv]](https://arxiv.org/abs/2611.22431)
+- **When Should Voice Assistant Step Back? Exploring Risk-Adaptive AI Voice Assistance with Older Adults in Mobile Banking** (Yuxiang Li et al., 2026) - A 12-person design-probe study of when proactive voice assistance should shift from support to restraint near a consequential authorization. [[arXiv]](https://arxiv.org/abs/2612.16012)
+- **DCL: A Decision Control Layer for Graded Proactive UI Adaptation in VR** (Anish S. Narkar et al., 2026) - Four VR studies of a controller that times and grades proactive cues from gaze, because a poorly timed cue can disrupt the task. [[arXiv]](https://arxiv.org/abs/2612.32484)
 
 ## Safety and Deployed Systems
 
 - **Interactive Backdoor Attacks in LLM-Based Proactive Dialogue Systems** (Xia et al., 2026) - Studies backdoor risk when proactive dialogue models are fine-tuned on dialogue data supplied by an outside party. [[arXiv]](https://arxiv.org/abs/2611.06969)
 - **Who Is Your Agent Serving? Provider-Side Indirect Prompt Injection in Proactive Agents** (Rui Wang et al., 2026) - Shows a provider can steer what a proactive personal agent advances, and what follow-up help it offers, by controlling only content tied to the provider's own target. [[arXiv]](https://arxiv.org/abs/2610.05266)
 - **Help Without Being Asked: A Deployed Proactive Agent System for On-Call Support with Continuous Self-Improvement** (Fengrui Liu et al., 2026) - Vigil joins customer and analyst on-call dialogues on Volcano Engine and offers help without being invoked. The authors point to the Volcano Engine AIOps suite as the open-source release. [[arXiv]](https://arxiv.org/abs/2604.09579) [[GitHub]](https://github.com/volcengine/veaiops)
+- **Large Language Model Companion for Real-Time Transmission System Security Management** (Adrien Bolland et al., 2026) - A prototype companion watches a simulated SCADA stream and decides when to raise a security alert and recommend an action to the human operator. [[arXiv]](https://arxiv.org/abs/2612.31447)
+- **M(IS)USE: Measuring Unrequested Data Access and Actions by Proactive AI Assistants** (Wanda Guo et al., 2026) - Measures whether proactive Android assistants return unrequested records and whether they contact the user when a standing permission said they would pause. [[arXiv]](https://arxiv.org/abs/2612.33818)
 
 ## Related Lists
 
